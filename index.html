@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Calendar Event Classifier — monday.com App</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  body { font-family: -apple-system, Segoe UI, Roboto, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; color: #323338; line-height: 1.6; }
+  h1 { color: #0073ea; }
+  h2 { margin-top: 32px; }
+  .badge { display: inline-block; background: #f0f3ff; color: #0073ea; padding: 4px 10px; border-radius: 6px; font-size: 13px; }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #e6e9ef; font-size: 13px; color: #676879; }
+  a { color: #0073ea; }
+</style>
+</head>
+<body>
+  <span class="badge">monday.com App</span>
+  <h1>Calendar Event Classifier</h1>
+  <p>Calendar Event Classifier is a monday.com integration that automatically syncs a user's
+     Google Calendar meetings into a monday.com board and classifies each meeting by type —
+     using either keyword-based rules or AI — so teams can see at a glance how their time is
+     being spent, without manual data entry.</p>
+
+  <h2>What the app does</h2>
+  <ul>
+    <li>Connects to a user's Google Calendar with <strong>read-only</strong> access</li>
+    <li>Reads upcoming and recent calendar events</li>
+    <li>Creates or updates corresponding items on a monday.com board for each event</li>
+    <li>Classifies each synced item (e.g. "Sales", "Support", "Interview") using either
+        user-defined keyword rules or, on the Pro plan, AI-based classification</li>
+    <li>Lets users manually correct a misclassified item directly from the monday.com dashboard</li>
+  </ul>
+
+  <h2>Data we access</h2>
+  <p>The app requests a single Google OAuth scope:
+     <code>https://www.googleapis.com/auth/calendar.readonly</code>.
+     This is used exclusively to read the titles, times, locations, and attendees of a user's
+     calendar events, in order to create and classify corresponding items on their monday.com
+     board. The app never modifies, deletes, or writes anything back to the user's Google
+     Calendar.</p>
+
+  <h2>Where the app runs</h2>
+  <p>Calendar Event Classifier runs as a Board View inside monday.com. It does not have a
+     separate public sign-up flow — it's installed and used entirely within a user's existing
+     monday.com account.</p>
+
+  <p>See our <a href="./privacy.html">Privacy Policy</a> for details on data handling.</p>
+
+  <footer>
+    Calendar Event Classifier &middot; a monday.com Board View integration
+  </footer>
+</body>
+</html>
